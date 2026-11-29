@@ -1,7 +1,7 @@
 import { MountResult, expect, test } from '@playwright/experimental-ct-react'
 import { platform } from 'node:os'
 import { Locator } from 'playwright'
-import { Page } from 'playwright-core'
+import { Page } from 'playwright'
 import tmp from 'tmp'
 import { z } from 'zod'
 
