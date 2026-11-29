@@ -25,28 +25,28 @@ jobs:
         uses: cachix/install-nix-action@v32
 
       - name: Load Nix dev shell ❄️
-        run: node --version && yarn --version
+        run: node --version && pnpm --version
 
       - name: Install dependencies 📦
-        run: yarn install
+        run: pnpm install --frozen-lockfile
 
       - name: Lint 🧹
-        run: yarn lint
+        run: pnpm lint
 
       - name: Check TypeScript types 📏
-        run: yarn tsc
+        run: pnpm tsc
 
       - name: Check Prettier formatting 🧹
         run: task prettier-check
 
       - name: Run tests 🧪
-        run: yarn test
+        run: pnpm test
 
       - name: Install Playwright Browsers 🌐
-        run: yarn playwright install chromium firefox
+        run: pnpm exec playwright install chromium firefox
 
       - name: Run component tests 🎭
-        run: yarn test-ct
+        run: pnpm test-ct
 
       - name: Upload test results if component tests fail 😭
         if: failure()
@@ -56,10 +56,10 @@ jobs:
           path: playwright-report
 
       - name: Build 🏗️
-        run: yarn build
+        run: pnpm build
 
       - name: Build Storybook 📚
-        run: yarn build-storybook
+        run: pnpm build-storybook
 
       - name: Deploy 🚀
         if: github.ref == 'refs/heads/main'

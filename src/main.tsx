@@ -17,7 +17,7 @@ if (import.meta.env.PROD) {
   })
 }
 
-// Set to try the TestApp (used in component tests) when running with yarn dev
+// Set to try the TestApp (used in component tests) when running with pnpm dev
 const useTestApp: boolean = import.meta.env.VITE_USE_TEST_APP === 'true'
 
 ReactDOM.createRoot(getDocumentRoot()).render(useTestApp ? <TestApp /> : <ProdApp />)

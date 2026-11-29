@@ -22,8 +22,7 @@
         default = pkgs.mkShellNoCC {
           packages = with pkgs; [
             nodejs_24
-            # Yarn classic is only a launcher: it hands off to the version pinned by yarnPath in .yarnrc.yml
-            yarn
+            pnpm_12
             go-task
             gh
             jq

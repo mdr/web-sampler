@@ -6,7 +6,7 @@ A web app to capture audio clips and manage a database of sounds.
 
 ## Development
 
-The development tools (Node, Yarn, Task, etc.) are pinned in a [Nix](https://nixos.org/) flake. Enter the dev shell with:
+The development tools (Node, pnpm, Task, etc.) are pinned in a [Nix](https://nixos.org/) flake. Enter the dev shell with:
 
 ```sh
 nix develop

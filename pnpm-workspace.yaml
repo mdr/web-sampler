@@ -1,0 +1,7 @@
+# Don't install package versions published less than 7 days ago (in minutes): adopt with the early majority,
+# not on release day, and give compromised releases time to be caught and pulled
+minimumReleaseAge: 10080
+
+# Dependencies allowed to run install scripts; pnpm blocks all others
+allowBuilds:
+  esbuild: true

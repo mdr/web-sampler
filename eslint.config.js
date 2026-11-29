@@ -27,7 +27,6 @@ const configs = [
   },
   {
     ignores: [
-      '.yarn',
       'coverage',
       'dist',
       'playwright-report',

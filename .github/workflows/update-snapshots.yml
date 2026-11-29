@@ -23,16 +23,16 @@ jobs:
         uses: cachix/install-nix-action@v32
 
       - name: Load Nix dev shell ❄️
-        run: node --version && yarn --version
+        run: node --version && pnpm --version
 
       - name: Install dependencies 📦
-        run: yarn install
+        run: pnpm install --frozen-lockfile
 
       - name: Install Playwright Browsers 🌐
-        run: yarn playwright install chromium firefox
+        run: pnpm exec playwright install chromium firefox
 
       - name: Update component test snapshots 🔄
-        run: yarn test-ct --update-snapshots
+        run: pnpm test-ct --update-snapshots
 
       - name: Check for changes 🔍
         id: git-check

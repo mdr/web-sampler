@@ -5,13 +5,13 @@ tasks:
   run:
     desc: Run the app in development mode
     cmds:
-      - yarn
-      - yarn dev
+      - pnpm install
+      - pnpm dev
   run-test-app:
     desc: Run the TestApp (used in component tests)
     cmds:
-      - yarn
-      - VITE_USE_TEST_APP=true yarn dev
+      - pnpm install
+      - VITE_USE_TEST_APP=true pnpm dev
   update-screenshots:
     aliases:
       - us
@@ -19,13 +19,15 @@ tasks:
     vars:
       PLAYWRIGHT_VERSION:
         sh: jq -r '.devDependencies."@playwright/experimental-ct-react" | sub("^\\^"; "")' package.json
+      PNPM_VERSION:
+        sh: pnpm --version
     cmds:
       - >-
         docker run -it --rm 
         -p 9323:9323 
         -v $(pwd):$(pwd) 
-        mcr.microsoft.com/playwright:v{{.PLAYWRIGHT_VERSION}}-jammy 
-        sh -c "cd $(pwd) && yarn && NODE_OPTIONS=--max_old_space_size=8192 yarn test-ct --update-snapshots"
+        mcr.microsoft.com/playwright:v{{.PLAYWRIGHT_VERSION}}-noble 
+        sh -c "cd $(pwd) && npx --yes pnpm@{{.PNPM_VERSION}} install --frozen-lockfile && NODE_OPTIONS=--max_old_space_size=8192 npx --yes pnpm@{{.PNPM_VERSION}} test-ct --update-snapshots"
   update-screenshots-ci:
     aliases:
       - us-ci
@@ -37,50 +39,46 @@ tasks:
       - ca
     desc: Run CI checks locally
     cmds:
-      - yarn
-      - yarn tsc
-      - yarn lint
+      - pnpm install
+      - pnpm tsc
+      - pnpm lint
       - task: prettier-check
-      - yarn test --run
-      - yarn playwright install
-      - yarn test-ct --project chromium
+      - pnpm test --run
+      - pnpm exec playwright install
+      - pnpm test-ct --project chromium
   iwft:
     desc: Run Isolated Whole-Frontend Tests (IWFTs) using Playwright Component Testing
     cmds:
-      - yarn
-      - yarn playwright install
-      - yarn test-ct --project chromium
+      - pnpm install
+      - pnpm exec playwright install
+      - pnpm test-ct --project chromium
   iwft-ui:
     desc: Run Isolated Whole-Frontend Tests (IWFTs) using Playwright Component Testing with Test Runner UI
     cmds:
-      - yarn
-      - yarn playwright install
-      - yarn test-ct --ui --project chromium
-  update-yarn:
-    desc: Update yarn to the latest version
-    cmds:
-      - yarn set version latest
+      - pnpm install
+      - pnpm exec playwright install
+      - pnpm test-ct --ui --project chromium
   prettier-fix:
     desc: Run prettier on all applicable files
     cmds:
-      - yarn prettier . --write
+      - pnpm prettier . --write
   prettier-check:
     desc: Check files conform to Prettier formatting
     cmds:
-      - yarn prettier . --check
+      - pnpm prettier . --check
   coverage:
     desc: Generate test coverage report
     dir: .
     cmds:
-      - yarn
-      - yarn coverage
+      - pnpm install
+      - pnpm coverage
       - open coverage/index.html
   coverage-ct:
     desc: Run component tests and generate coverage report
     cmds:
-      - yarn
-      - yarn playwright install
-      - yarn test-ct
+      - pnpm install
+      - pnpm exec playwright install
+      - pnpm test-ct
       - open report/coverage/index.html
   update-nix:
     desc: Update the Nix flake inputs (bumps the dev shell tools)
@@ -89,13 +87,13 @@ tasks:
   lint:
     desc: Run ESLint
     cmds:
-      - yarn
-      - yarn lint
+      - pnpm install
+      - pnpm lint
   tsc:
     desc: Check TypeScript types
     cmds:
-      - yarn
-      - yarn tsc
+      - pnpm install
+      - pnpm tsc
   bundle-visualizer:
     desc: Visualise bundle size
     cmds:
