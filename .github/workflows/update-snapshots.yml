@@ -8,7 +8,7 @@ on:
 
 jobs:
   update-snapshots:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         # Run every step inside the Nix dev shell defined in flake.nix
