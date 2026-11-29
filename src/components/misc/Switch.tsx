@@ -1,4 +1,4 @@
-import { Children, ReactElement, ReactNode, cloneElement, isValidElement } from 'react'
+import { Children, ReactElement, ReactNode, isValidElement } from 'react'
 
 import { Option } from '../../utils/types/Option.ts'
 
@@ -12,6 +12,7 @@ export interface SwitchProps {
 export const Switch = ({ children }: SwitchProps) => {
   let match: Option<ReactElement> = undefined
   let defaultCase: Option<ReactElement> = undefined
+  // eslint-disable-next-line @eslint-react/no-children-to-array -- Switch works by inspecting its Case children
   for (const child of Children.toArray(children)) {
     if (isValidElement(child)) {
       const childProps: unknown = child.props
@@ -25,7 +26,7 @@ export const Switch = ({ children }: SwitchProps) => {
       }
     }
   }
-  return match === undefined ? defaultCase : cloneElement(match)
+  return match ?? defaultCase
 }
 
 export interface CaseProps {

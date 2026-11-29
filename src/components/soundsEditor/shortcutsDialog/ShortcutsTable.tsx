@@ -18,8 +18,8 @@ export const ShortcutsTable = () => {
     <table className="min-w-full divide-y divide-gray-200">
       <ShortcutsTableHeader />
       <tbody className="divide-y divide-gray-200 bg-white">
-        {shortcuts.map((shortcut, index) => (
-          <ShortcutsTableRow key={index} shortcut={shortcut.key} action={shortcut.action} />
+        {shortcuts.map((shortcut) => (
+          <ShortcutsTableRow key={shortcut.action} shortcut={shortcut.key} action={shortcut.action} />
         ))}
       </tbody>
     </table>

@@ -1,5 +1,5 @@
 import { mdiKeyboard } from '@mdi/js'
-import { useContext } from 'react'
+import { use } from 'react'
 import { DialogTrigger, OverlayTriggerStateContext } from 'react-aria-components'
 import { useHotkeys } from 'react-hotkeys-hook'
 
@@ -18,7 +18,7 @@ export const ShortcutsButton = () => (
 )
 
 const ActualShortcutsButton = () => {
-  const state = useContext(OverlayTriggerStateContext)
+  const state = use(OverlayTriggerStateContext)
   useHotkeys('shift+?', () => state?.toggle(), { useKey: true })
   return <Button testId={EditSoundPaneTestIds.shortcutsButton} icon={mdiKeyboard} label="Shortcuts" />
 }

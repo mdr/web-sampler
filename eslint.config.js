@@ -1,9 +1,8 @@
-import { fixupConfigRules } from '@eslint/compat'
+import eslintReact from '@eslint-react/eslint-plugin'
 import pluginJs from '@eslint/js'
 import tsParser from '@typescript-eslint/parser'
 import hooksPlugin from 'eslint-plugin-react-hooks'
 import reactRefresh from 'eslint-plugin-react-refresh'
-import eslintRecommendedConfig from 'eslint-plugin-react/configs/recommended.js'
 import globals from 'globals'
 import tseslint from 'typescript-eslint'
 
@@ -53,7 +52,7 @@ const configs = [
   pluginJs.configs.recommended,
   ...tseslint.configs.stylisticTypeChecked.map(restrictToTsFiles),
   ...tseslint.configs.strictTypeChecked.map(restrictToTsFiles),
-  ...fixupConfigRules({ ...eslintRecommendedConfig, settings: { react: { version: 'detect' } } }),
+  restrictToTsFiles(eslintReact.configs['recommended-type-checked']),
   {
     files: tsFilePatterns,
     rules: {
@@ -61,11 +60,20 @@ const configs = [
       '@typescript-eslint/no-inferrable-types': 'off',
       '@typescript-eslint/restrict-template-expressions': ['error', { allowNumber: true }],
       '@typescript-eslint/unbound-method': 'off',
+      // Hook rules come from eslint-plugin-react-hooks (the React team's, which also skips src/tests, where
+      // `use` is Playwright's fixture callback); turn off @eslint-react's duplicates of them
+      '@eslint-react/purity': 'off',
+      '@eslint-react/rules-of-hooks': 'off',
+      '@eslint-react/set-state-in-effect': 'off',
+      '@eslint-react/set-state-in-render': 'off',
+      '@eslint-react/use-memo': 'off',
+      // Kept from eslint-plugin-react's recommended set, which @eslint-react's recommended preset leaves off
+      '@eslint-react/dom-no-unknown-property': 'error',
+      '@eslint-react/dom-no-unsafe-target-blank': 'error',
+      '@eslint-react/no-duplicate-key': 'error',
+      '@eslint-react/no-missing-component-display-name': 'error',
       'object-shorthand': ['error', 'always'],
       'react-refresh/only-export-components': 'warn',
-      'react/no-unescaped-entities': 'off',
-      'react/prop-types': 'off',
-      'react/react-in-jsx-scope': 'off',
       quotes: ['error', 'single', { avoidEscape: true }],
     },
   },

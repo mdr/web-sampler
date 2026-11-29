@@ -1,4 +1,4 @@
-import { useCallback, useContext, useEffect, useState } from 'react'
+import { use, useCallback, useEffect, useState } from 'react'
 
 import { useRequestAnimationFrame } from '../utils/hooks/useRequestAnimationFrame.ts'
 import { Option } from '../utils/types/Option.ts'
@@ -7,7 +7,7 @@ import { AudioPlayer } from './AudioPlayer.ts'
 import { AudioPlayerContext } from './AudioPlayerContext.ts'
 
 const useAudioPlayer = (): AudioPlayer => {
-  const audioPlayer = useContext(AudioPlayerContext)
+  const audioPlayer = use(AudioPlayerContext)
   if (audioPlayer === undefined) {
     throw new Error('no AudioPlayer available in context')
   }

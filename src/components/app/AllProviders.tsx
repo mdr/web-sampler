@@ -15,14 +15,14 @@ export interface AllProvidersProps {
 export const AllProviders = ({ config, children }: AllProvidersProps) => {
   const { audioRecorderService, audioPlayer, soundLibrary, storageService, audioOperations } = config
   return (
-    <AudioRecorderServiceContext.Provider value={audioRecorderService}>
-      <AudioPlayerContext.Provider value={audioPlayer}>
-        <AudioOperationsContext.Provider value={audioOperations}>
-          <SoundLibraryContext.Provider value={soundLibrary}>
-            <StorageServiceContext.Provider value={storageService}>{children}</StorageServiceContext.Provider>
-          </SoundLibraryContext.Provider>
-        </AudioOperationsContext.Provider>
-      </AudioPlayerContext.Provider>
-    </AudioRecorderServiceContext.Provider>
+    <AudioRecorderServiceContext value={audioRecorderService}>
+      <AudioPlayerContext value={audioPlayer}>
+        <AudioOperationsContext value={audioOperations}>
+          <SoundLibraryContext value={soundLibrary}>
+            <StorageServiceContext value={storageService}>{children}</StorageServiceContext>
+          </SoundLibraryContext>
+        </AudioOperationsContext>
+      </AudioPlayerContext>
+    </AudioRecorderServiceContext>
   )
 }

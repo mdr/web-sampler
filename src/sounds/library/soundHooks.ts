@@ -1,4 +1,4 @@
-import { useCallback, useContext, useEffect, useState } from 'react'
+import { use, useCallback, useEffect, useState } from 'react'
 
 import { Image } from '../../types/Image.ts'
 import { Sound, SoundId } from '../../types/Sound.ts'
@@ -12,7 +12,7 @@ import { SoundLibraryContext } from './SoundLibraryContext.ts'
 import { SoundboardActions } from './SoundboardActions.ts'
 
 const useSoundLibrary = (): SoundLibrary => {
-  const soundLibrary = useContext(SoundLibraryContext)
+  const soundLibrary = use(SoundLibraryContext)
   if (soundLibrary === undefined) {
     throw new Error('no SoundLibrary available in context')
   }
@@ -41,7 +41,7 @@ export const useSoundLibraryState = <Selected = SoundLibraryState>(
   selector: (state: SoundLibraryState) => Selected = (state) => state as Selected,
 ): Selected => {
   const soundLibrary = useSoundLibrary()
-  const [selectedState, setSelectedState] = useState(selector(getSoundLibraryState(soundLibrary)))
+  const [selectedState, setSelectedState] = useState(() => selector(getSoundLibraryState(soundLibrary)))
   const handleUpdate = useCallback(
     () => setSelectedState(selector(getSoundLibraryState(soundLibrary))),
     [soundLibrary, setSelectedState, selector],
