@@ -2,18 +2,30 @@
 
 version: 2
 updates:
+  # Covers pnpm too (pnpm-lock.yaml)
   - package-ecosystem: npm
     directory: '/'
     schedule:
       interval: 'daily'
+    # Match minimumReleaseAge in pnpm-workspace.yaml: pnpm rejects lockfile entries younger than that,
+    # so a newer proposal would fail CI. (Security updates ignore cooldown.)
+    cooldown:
+      default-days: 7
     groups:
       storybook:
         patterns:
           - '@storybook/*'
           - 'storybook'
           - 'eslint-plugin-storybook'
+    ignore:
+      # @playwright/experimental-ct-react stopped at 1.62, and playwright must match it. Remove once the
+      # component tests are migrated to Playwright's stories model.
+      - dependency-name: 'playwright'
+      - dependency-name: '@playwright/experimental-ct-react'
     versioning-strategy: increase
   - package-ecosystem: 'github-actions'
     directory: '/'
     schedule:
       interval: 'weekly'
+    cooldown:
+      default-days: 7
