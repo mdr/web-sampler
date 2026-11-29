@@ -22,6 +22,9 @@ updates:
       # component tests are migrated to Playwright's stories model.
       - dependency-name: 'playwright'
       - dependency-name: '@playwright/experimental-ct-react'
+      # Track the Node major in flake.nix (nodejs_24), not the latest
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
     versioning-strategy: increase
   - package-ecosystem: 'github-actions'
     directory: '/'
