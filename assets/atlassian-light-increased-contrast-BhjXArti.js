@@ -132,6 +132,9 @@ html[data-color-mode="dark"][data-contrast-mode="more"][data-theme~="dark:light"
   --ds-background-code-removed-highlight: #FFECEB;
   --ds-background-code-removed-line: #FFD5D266;
   --ds-background-disabled: #0515240F;
+  --ds-background-draghandle: #123263;
+  --ds-background-droptarget: #E9F2FE;
+  --ds-background-droptarget-hovered: #CFE1FD;
   --ds-background-input: #FFFFFF;
   --ds-background-input-hovered: #F8F8F8;
   --ds-background-input-pressed: #FFFFFF;
@@ -235,6 +238,8 @@ html[data-color-mode="dark"][data-contrast-mode="more"][data-theme~="dark:light"
   --ds-border-accent-gray-subtle: #B7B9BE;
   --ds-border-code: #0B120E24;
   --ds-border-disabled: #0B120E24;
+  --ds-border-dropindicator: #1558BC;
+  --ds-border-dropindicator-warning: #9E4C00;
   --ds-border-focused: #1558BC;
   --ds-border-input: #505258;
   --ds-border-input-search: #0B120E24;

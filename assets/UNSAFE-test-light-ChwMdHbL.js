@@ -1,6 +1,6 @@
 var e=`
-html[data-color-mode="light"][data-theme~="light:light"], [data-subtree-theme][data-color-mode="light"][data-theme~="light:light"],
-html[data-color-mode="dark"][data-theme~="dark:light"], [data-subtree-theme][data-color-mode="dark"][data-theme~="dark:light"] {
+html[data-color-mode="light"][data-theme~="light:UNSAFE-test-light"], [data-subtree-theme][data-color-mode="light"][data-theme~="light:UNSAFE-test-light"],
+html[data-color-mode="dark"][data-theme~="dark:UNSAFE-test-light"], [data-subtree-theme][data-color-mode="dark"][data-theme~="dark:UNSAFE-test-light"] {
   color-scheme: light;
   --ds-background-accent-lime-subtlest: #EFFFD6;
   --ds-background-accent-lime-subtlest-hovered: #D3F1A7;
@@ -130,6 +130,9 @@ html[data-color-mode="dark"][data-theme~="dark:light"], [data-subtree-theme][dat
   --ds-background-code-removed-highlight: #FFECEB;
   --ds-background-code-removed-line: #FFD5D266;
   --ds-background-disabled: #0515240F;
+  --ds-background-draghandle: #AE4787;
+  --ds-background-droptarget: #E7F9FF;
+  --ds-background-droptarget-hovered: #C6EDFB;
   --ds-background-input: #FFFFFF;
   --ds-background-input-hovered: #F8F8F8;
   --ds-background-input-pressed: #FFFFFF;
@@ -145,21 +148,21 @@ html[data-color-mode="dark"][data-theme~="dark:light"], [data-subtree-theme][dat
   --ds-background-neutral-bold: #292A2E;
   --ds-background-neutral-bold-hovered: #3B3D42;
   --ds-background-neutral-bold-pressed: #505258;
-  --ds-background-selected: #E9F2FE;
-  --ds-background-selected-hovered: #CFE1FD;
-  --ds-background-selected-pressed: #8FB8F6;
-  --ds-background-selected-bold: #1868DB;
-  --ds-background-selected-bold-hovered: #1558BC;
-  --ds-background-selected-bold-pressed: #123263;
-  --ds-background-brand-subtlest: #E9F2FE;
-  --ds-background-brand-subtlest-hovered: #CFE1FD;
-  --ds-background-brand-subtlest-pressed: #ADCBFB;
-  --ds-background-brand-bold: #1868DB;
-  --ds-background-brand-bold-hovered: #1558BC;
-  --ds-background-brand-bold-pressed: #144794;
-  --ds-background-brand-boldest: #1C2B42;
-  --ds-background-brand-boldest-hovered: #123263;
-  --ds-background-brand-boldest-pressed: #144794;
+  --ds-background-selected: #E7F9FF;
+  --ds-background-selected-hovered: #C6EDFB;
+  --ds-background-selected-pressed: #9DD9EE;
+  --ds-background-selected-bold: #227D9B;
+  --ds-background-selected-bold-hovered: #206A83;
+  --ds-background-selected-bold-pressed: #164555;
+  --ds-background-brand-subtlest: #F8EEFE;
+  --ds-background-brand-subtlest-hovered: #EED7FC;
+  --ds-background-brand-subtlest-pressed: #E3BDFA;
+  --ds-background-brand-bold: #964AC0;
+  --ds-background-brand-bold-hovered: #803FA5;
+  --ds-background-brand-bold-pressed: #673286;
+  --ds-background-brand-boldest: #35243F;
+  --ds-background-brand-boldest-hovered: #48245D;
+  --ds-background-brand-boldest-pressed: #673286;
   --ds-background-danger: #FFECEB;
   --ds-background-danger-hovered: #FFD5D2;
   --ds-background-danger-pressed: #FFB8B2;
@@ -233,12 +236,14 @@ html[data-color-mode="dark"][data-theme~="dark:light"], [data-subtree-theme][dat
   --ds-border-accent-gray-subtle: #B7B9BE;
   --ds-border-code: #0B120E24;
   --ds-border-disabled: #0515240F;
-  --ds-border-focused: #4688EC;
+  --ds-border-dropindicator: #2898BD;
+  --ds-border-dropindicator-warning: #E06C00;
+  --ds-border-focused: #42B2D7;
   --ds-border-input: #8C8F97;
   --ds-border-input-search: #0B120E24;
   --ds-border-inverse: #FFFFFF;
-  --ds-border-selected: #1868DB;
-  --ds-border-brand: #1868DB;
+  --ds-border-selected: #227D9B;
+  --ds-border-brand: #AE4787;
   --ds-border-danger: #E2483D;
   --ds-border-danger-subtle: #FD9891;
   --ds-border-warning: #E06C00;
@@ -284,8 +289,8 @@ html[data-color-mode="dark"][data-theme~="dark:light"], [data-subtree-theme][dat
   --ds-text-code-tags: #9E4C00;
   --ds-text-disabled: #080F214A;
   --ds-text-inverse: #FFFFFF;
-  --ds-text-selected: #1868DB;
-  --ds-text-brand: #1868DB;
+  --ds-text-selected: #206A83;
+  --ds-text-brand: #943D73;
   --ds-text-danger: #AE2E24;
   --ds-text-danger-bolder: #5D1F1A;
   --ds-text-warning: #9E4C00;
@@ -312,8 +317,8 @@ html[data-color-mode="dark"][data-theme~="dark:light"], [data-subtree-theme][dat
   --ds-icon-accent-gray: #7D818A;
   --ds-icon-disabled: #080F214A;
   --ds-icon-inverse: #FFFFFF;
-  --ds-icon-selected: #1868DB;
-  --ds-icon-brand: #1868DB;
+  --ds-icon-selected: #206A83;
+  --ds-icon-brand: #943D73;
   --ds-icon-danger: #C9372C;
   --ds-icon-warning: #E06C00;
   --ds-icon-warning-inverse: #292A2E;
@@ -322,8 +327,8 @@ html[data-color-mode="dark"][data-theme~="dark:light"], [data-subtree-theme][dat
   --ds-icon-information: #357DE8;
   --ds-icon-subtlest: #6B6E76;
   --ds-icon-subtle: #505258;
-  --ds-link: #1868DB;
-  --ds-link-pressed: #1558BC;
+  --ds-link: #206A83;
+  --ds-link-pressed: #164555;
   --ds-link-visited: #803FA5;
   --ds-link-visited-pressed: #48245D;
   --ds-interaction-hovered: #00000029;
@@ -331,7 +336,7 @@ html[data-color-mode="dark"][data-theme~="dark:light"], [data-subtree-theme][dat
   --ds-skeleton: #0515240F;
   --ds-skeleton-subtle: #17171708;
   --ds-blanket: #050C1F75;
-  --ds-blanket-selected: #388BFF14;
+  --ds-blanket-selected: #1D9AAA1A;
   --ds-blanket-danger: #EF5C4814;
   --ds-chart-categorical-1: #357DE8;
   --ds-chart-categorical-1-hovered: #1868DB;
@@ -444,19 +449,19 @@ html[data-color-mode="dark"][data-theme~="dark:light"], [data-subtree-theme][dat
   --ds-rovo-icon-saffron: #FCA700;
   --ds-rovo-icon-blue: #1868DB;
   --ds-rovo-icon-purple: #AF59E1;
-  --ds-surface: #FFFFFF;
-  --ds-surface-hovered: #F0F1F2;
-  --ds-surface-pressed: #DDDEE1;
+  --ds-surface: #F8EEFE;
+  --ds-surface-hovered: #D8A0F7;
+  --ds-surface-pressed: #C97CF4;
   --ds-surface-container: #17171708;
   --ds-surface-container-hovered: #0515240F;
   --ds-surface-container-pressed: #0B120E24;
-  --ds-surface-overlay: #FFFFFF;
-  --ds-surface-overlay-hovered: #F0F1F2;
-  --ds-surface-overlay-pressed: #DDDEE1;
-  --ds-surface-raised: #FFFFFF;
-  --ds-surface-raised-hovered: #F0F1F2;
-  --ds-surface-raised-pressed: #DDDEE1;
-  --ds-surface-sunken: #F8F8F8;
+  --ds-surface-overlay: #F8EEFE;
+  --ds-surface-overlay-hovered: #D8A0F7;
+  --ds-surface-overlay-pressed: #C97CF4;
+  --ds-surface-raised: #F8EEFE;
+  --ds-surface-raised-hovered: #D8A0F7;
+  --ds-surface-raised-pressed: #C97CF4;
+  --ds-surface-sunken: #EED7FC;
   --ds-rovo-surface-overlay: #F8F8F8;
   --ds-rovo-surface-overlay-hovered: #F0F1F2;
   --ds-rovo-surface-overlay-pressed: #DDDEE1;
