@@ -73,8 +73,10 @@ jobs:
     needs: [build-and-test]
     if: ${{ github.actor == 'dependabot[bot]' && github.event_name == 'pull_request'}}
     steps:
-      - name: Enable auto-merge
-        run: gh pr merge --auto --merge "$PR_URL"
+      # This job only runs once build-and-test has passed, so merge straight away. `gh pr merge --auto` fails
+      # with "Pull request is in unstable status" while other checks (e.g. Socket Security) are still pending.
+      - name: Merge
+        run: gh pr merge --merge "$PR_URL"
         env:
           PR_URL: ${{github.event.pull_request.html_url}}
           GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
