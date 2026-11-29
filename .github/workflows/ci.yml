@@ -11,7 +11,7 @@ on:
 
 jobs:
   build-and-test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         # Run every step inside the Nix dev shell defined in flake.nix
@@ -69,7 +69,7 @@ jobs:
 
   dependabot:
     name: Enable auto-merge for Dependabot PRs 🤖
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: [build-and-test]
     if: ${{ github.actor == 'dependabot[bot]' && github.event_name == 'pull_request'}}
     steps:
