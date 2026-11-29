@@ -8,7 +8,7 @@ on:
 
 jobs:
   update-snapshots:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         # Run every step inside the Nix dev shell defined in flake.nix
@@ -20,7 +20,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Install Nix ❄️
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
 
       - name: Load Nix dev shell ❄️
         run: node --version && yarn --version
