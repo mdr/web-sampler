@@ -6,7 +6,9 @@ updates:
   - package-ecosystem: npm
     directory: '/'
     schedule:
-      interval: 'daily'
+      # Weekly, with minor and patch bumps grouped below: about one PR a week rather than one per package per day.
+      # (The group doesn't apply to security updates: without `applies-to`, a group covers version updates only.)
+      interval: 'weekly'
     # Match minimumReleaseAge in pnpm-workspace.yaml: pnpm rejects lockfile entries younger than that,
     # so a newer proposal would fail CI. (Security updates ignore cooldown.)
     cooldown:
@@ -17,6 +19,13 @@ updates:
           - '@storybook/*'
           - 'storybook'
           - 'eslint-plugin-storybook'
+      # Everything else, except majors, which stay one per PR so a breaking one doesn't hold the rest back
+      minor-and-patch:
+        patterns:
+          - '*'
+        update-types:
+          - 'minor'
+          - 'patch'
     ignore:
       # @playwright/experimental-ct-react stopped at 1.62, and playwright must match it. Remove once the
       # component tests are migrated to Playwright's stories model.

@@ -1,0 +1,7 @@
+# https://docs.socket.dev/docs/socket-yml
+version: 2
+
+# Socket's GitHub app: keep its alert check, and its comments when a dependency change has a problem, but don't post
+# the dependency overview table on every PR
+githubApp:
+  dependencyOverviewEnabled: false
