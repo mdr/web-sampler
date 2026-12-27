@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@atlaskit/inline-edit':
-        specifier: ^16.7.2
-        version: 16.7.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)
+        specifier: ^16.7.4
+        version: 16.7.4(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)
       '@breezystack/lamejs':
         specifier: ^1.2.7
         version: 1.2.7
@@ -27,20 +27,20 @@ importers:
         specifier: ^1.6.1
         version: 1.6.1
       '@sentry/react':
-        specifier: ^11.27.0
-        version: 11.27.0(react-router@7.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        specifier: ^11.28.0
+        version: 11.28.0(react-router@7.18.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@ungap/structured-clone':
         specifier: ^1.4.0
         version: 1.4.0
       '@zip.js/zip.js':
-        specifier: ^2.27.0
-        version: 2.27.0
+        specifier: ^2.28.0
+        version: 2.28.0
       async-lock:
         specifier: ^1.5.0
         version: 1.5.0
       beautiful-react-hooks:
         specifier: ^5.0.3
-        version: 5.0.3(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
+        version: 5.0.3(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
       bowser:
         specifier: ^2.15.1
         version: 2.15.1
@@ -63,8 +63,8 @@ importers:
         specifier: ^3.36.1
         version: 3.36.1
       immer:
-        specifier: ^11.2.14
-        version: 11.2.14
+        specifier: ^11.2.15
+        version: 11.2.15
       jotai:
         specifier: ^3.1.0
         version: 3.1.0(@types/react@19.3.4)(react@19.3.1)
@@ -99,14 +99,14 @@ importers:
         specifier: ^19.3.2
         version: 19.3.2(@types/react@19.3.4)(konva@10.14.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-resizable-panels:
-        specifier: ^4.27.4
-        version: 4.27.4(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^4.27.6
+        version: 4.27.6(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-resize-detector:
-        specifier: ^12.3.0
-        version: 12.3.0(react@19.3.1)
+        specifier: ^12.3.1
+        version: 12.3.1(react@19.3.1)
       react-router-dom:
-        specifier: ^7.18.7
-        version: 7.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^7.18.8
+        version: 7.18.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-spinners:
         specifier: ^0.17.1
         version: 0.17.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -250,8 +250,8 @@ importers:
         specifier: ^31.3.0
         version: 31.3.0
       monocart-reporter:
-        specifier: ^2.15.1
-        version: 2.15.1
+        specifier: ^2.15.2
+        version: 2.15.2
       playwright:
         specifier: 1.62.1
         version: 1.62.1
@@ -379,15 +379,10 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/inline-edit@16.7.2':
-    resolution: {integrity: sha512-gYran74J19oEPeVREECgsm0mMWhv3OQvmENTt16SQktT7pSmRtOTMkKqPFL0HEZOMg/teFDDMDlaic1Rxp704g==}
+  '@atlaskit/inline-edit@16.7.4':
+    resolution: {integrity: sha512-BxmeQP0Ph4reozADibyHsVT1rWV1DUqHNAE0LvmySQlphqpMK7EeB1aeLwgyoTWdp+7r/3PgSkUEohrL6hrloQ==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
-
-  '@atlaskit/interaction-context@4.1.0':
-    resolution: {integrity: sha512-dgi1J2MqewK4h9asP8CcVJoqIuZPDPUVAQVDtRoLWy0/o7FAywMhzJI1sh7wOVtO8QkQ2Cm11hSROtWbk/ufBA==}
-    peerDependencies:
-      react: ^18.2.0
 
   '@atlaskit/interaction-context@4.3.1':
     resolution: {integrity: sha512-lIq+8FyEOZbBvOZpMRj2FOloAFK+kCQQKOBfgiAl2J/fqpCZthCAj9J+xswaAhXzI3rXP+2PRbdVgiXyZzDSVQ==}
@@ -477,6 +472,11 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
+  '@atlaskit/tokens@20.17.0':
+    resolution: {integrity: sha512-LoccUus5kgxPVmvJhTGqm6tmkQ5A4L2m2yOUFWn+g10HTIQaR9/KA3sy42J9XbVi5DAg+Y7hl2Pl16PEIziuyA==}
+    peerDependencies:
+      react: ^18.2.0 || ^19.0.0
+
   '@atlaskit/tooltip@24.4.2':
     resolution: {integrity: sha512-z1h10TeuajGT/dGnTdCLSH4vx2w5Tm6RW9affXkDxL/Mzar/cmGUSSjiIE1i4N/Jik8MqRVzMcejvZuXoKQEug==}
     peerDependencies:
@@ -491,6 +491,12 @@ packages:
 
   '@atlaskit/top-layer@8.4.1':
     resolution: {integrity: sha512-9cNsd0kBb9xMIfpDTKpN3knvvRPU20I8E+v+zLcsSOMUeUJVKnsdqxe97BKuzeG3GOnT1Kjp3jPZXOZpAbhyrQ==}
+    peerDependencies:
+      react: ^18.2.0 || ^19.0.0
+      react-dom: ^18.2.0 || ^19.0.0
+
+  '@atlaskit/top-layer@9.1.0':
+    resolution: {integrity: sha512-NrIOIDw1Hi+3IMs9U46Nqb62HWdGZMRGImC7nNaOPifMM0j2Hj6NPXz9TGY7Zmelzrg7cFv4izbLO805SloyKg==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
       react-dom: ^18.2.0 || ^19.0.0
@@ -1419,28 +1425,28 @@ packages:
   '@sec-ant/readable-stream@0.4.1':
     resolution: {integrity: sha512-831qok9r2t8AlxLko40y2ebgSDhenenCatLVeW/uBtnHPyhHOvG0C7TvfgecV+wHzIm5KUICgzmVpWS+IMEAeg==}
 
-  '@sentry/browser-utils@11.27.0':
-    resolution: {integrity: sha512-xC5IEUAEQ24Zmy8WvS+uNcYmrslPKV0Euq6ow1tc1uTfu7XGBSi8SDk9AOzQ5ZuhHxJMEwMAgwK8j37JrBIXeQ==}
+  '@sentry/browser-utils@11.28.0':
+    resolution: {integrity: sha512-Ssl76m9cCySva3sttNfcWuQPkmHfxmoBG00TIjpcaCpak5+tGnTGy4/DPv+oEYTpf/zY+qL7gQM4GMtnu/gjxQ==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/browser@11.27.0':
-    resolution: {integrity: sha512-IcijOfXOpmZ9IMiGL53mwDFwqI1fvj1J1F9tgNpN57uo8jBryvN0tuLutiS0uNJ9ZOoeE9dHX6fLwVThggpyRw==}
+  '@sentry/browser@11.28.0':
+    resolution: {integrity: sha512-La2/5PsuLGPXgcAqzUGnp5W1eqItLIUVLGBMQQIpiJPHa6sapbFgqjD6nnuqBcsYfD4pAEuYEy9pjs6H38ZNXw==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
   '@sentry/conventions@0.38.0':
     resolution: {integrity: sha512-JMjECG8vRRZUffebxoqx9BVorVd0J0u4t9xJGY3E2VAGce47v/C6JutV+5muoEXHgDrx68OnMFaQA8qNeD/0tw==}
     engines: {node: '>=14'}
 
-  '@sentry/core@11.27.0':
-    resolution: {integrity: sha512-XOWLFj4ffYQTlLTSggrXW4dUgRv8FGvnGgQ2M9NoVw0frdpiXvuugmp3zWzVh3vq2qzE06kPlvFTr9lU2i/K2Q==}
+  '@sentry/core@11.28.0':
+    resolution: {integrity: sha512-IebFgw19/TPNorKvUY9GFjwTnKt5nSbgoc9qJLmsKIBMwMpQrCCN4JTjA/lG0hGCZarNPDrtRiqxBH/uxVsUUg==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/feedback@11.27.0':
-    resolution: {integrity: sha512-rVtaisEXzIt4q5xfHgCJuKBMghcyy90OpO3BfL0XqTFzd2pecAnbiOWhlwzNy1Zb2rNutn5WxAdh5waySaVhCg==}
+  '@sentry/feedback@11.28.0':
+    resolution: {integrity: sha512-QSsFcF6zoc23aApHa+TrjW6ttMqY319IKXzbXOhx0qvFIdXAICZ6BR+EzbNQvFLcxAj7lNmhGxpU6eX7pKxLEg==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/react@11.27.0':
-    resolution: {integrity: sha512-QPL/VzRdCST/GrjPKyl5Imcaav/8veki3DYXUkwJRMmQpJIZxNWPJpC9ciVZR/eou9/6P6bDtSwLfTW7Xd1XZQ==}
+  '@sentry/react@11.28.0':
+    resolution: {integrity: sha512-r5YOYwbZZuBqkCs8/6gbB9Lm4hQXWuIiH3lDGXYfgAKlKE5w91u2SuFFBs8FjRkqet225lWsISSQyMivP8sGWw==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
     peerDependencies:
       react: 17.x || 18.x || 19.x
@@ -1449,12 +1455,12 @@ packages:
       react-router:
         optional: true
 
-  '@sentry/replay-canvas@11.27.0':
-    resolution: {integrity: sha512-zzyljHMRKUtKM3Fy4Nt8I3A1nnl0I0EVM3oDNfRdtPIrc38nEi8g+88//KxKiYeRaXLpq/QEQLQERkzv8qxVSQ==}
+  '@sentry/replay-canvas@11.28.0':
+    resolution: {integrity: sha512-4TCzI3kzMJLFTt4iZ/dCLShcppqX5w4O4v7SKMzAafkIA/fDpfRYto9oraiFgdr6nFaDPgiseU0C0PmplZ/Kyg==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/replay@11.27.0':
-    resolution: {integrity: sha512-g1Q08jeclI/ARLDFi4uNHoWqBimMVG1oqh1urOLSNqRafZV7/h9dXBPwLS5wedENhE+g2scWtODcAqOqf4y7Zg==}
+  '@sentry/replay@11.28.0':
+    resolution: {integrity: sha512-BSbLtjCdj5H1lqi95TjqeUKqnV5uus4zhiPOZPTpBV9ZPIEOn2uuuRbCQgV4DBoJnJNYxQkvZicYgfyW4S178g==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
   '@sinclair/typebox@0.34.52':
@@ -1918,8 +1924,8 @@ packages:
   '@xobotyi/scrollbar-width@1.9.5':
     resolution: {integrity: sha512-N8tkAACJx2ww8vFMneJmaAgmjAG1tnVBZJRLRcx061tmsLRZHSEZSLuGWnwPtunsSLvSqXQ2wfp7Mgqg1I+2dQ==}
 
-  '@zip.js/zip.js@2.27.0':
-    resolution: {integrity: sha512-l+MBRJNN6a4wt2sVc/8Hl9kh/RqI2N9XZ1YxjB9o9OoJR8dTQpLITZrxYWfBe3cTYAIPhhe7rGLtcv/0A02LPg==}
+  '@zip.js/zip.js@2.28.0':
+    resolution: {integrity: sha512-yqKlftN+fOTLFoxJSHQaJ5PuZSq24insaQQOStErUUHvmkeNnCdHQVYWppfch9HHCFIOjmim8E16O6uMuuqKkw==}
     engines: {bun: '>=0.7.0', deno: '>=1.0.0', node: '>=18.0.0'}
 
   accepts@1.3.8:
@@ -1941,6 +1947,11 @@ packages:
 
   acorn@8.19.0:
     resolution: {integrity: sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
+
+  acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
     engines: {node: '>=0.4.0'}
     hasBin: true
 
@@ -2098,8 +2109,8 @@ packages:
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
 
-  commander@15.0.0:
-    resolution: {integrity: sha512-z67u4ZhzCL/Tydu1lJARtEZYWbWaN7oYLHbsuzocr6y4N6WZAagG3RQ4FW61V1/0+jImpj293XfrcYnd1qxtPg==}
+  commander@15.1.0:
+    resolution: {integrity: sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ==}
     engines: {node: '>=22.12.0'}
 
   compare-versions@6.1.1:
@@ -2131,8 +2142,8 @@ packages:
     resolution: {integrity: sha512-9Kr/j4O16ISv8zBBhJoi4bXOYNTkFLOqSL3UDB0njXxCXNezjeyVrJyGOWtgfs/q2km1gwBcfH8q1yEGoMYunA==}
     engines: {node: '>=18'}
 
-  cookies@0.9.1:
-    resolution: {integrity: sha512-TG2hpqe4ELx54QER/S3HQ9SRVnQnGBtKUz5bLQWtYAQ+o6GpgMs6sYUvaiJjVxb+UXwhRhAEP3m7LbsIZ77Hmw==}
+  cookies@0.9.2:
+    resolution: {integrity: sha512-8BIbcC6tPZMv2/PD4PrB3CtKks7LmAWhA7FRZK/6/b/WJ2RUz00KCga7gq50S4/RhZ22kxefRFGgsuts0v3eoA==}
     engines: {node: '>= 0.8'}
 
   copy-to-clipboard@3.3.3:
@@ -2560,8 +2571,8 @@ packages:
     resolution: {integrity: sha512-Kpk9Sm7NmI+RHhnj6OIWDI1d6fIoFAtFt9RLaTMRlg/8w49juAStsrBgp0Dp4OdxdVbRIeKhtCUvoi/RuAhO4g==}
     engines: {node: '>= 0.6'}
 
-  http-errors@2.0.0:
-    resolution: {integrity: sha512-FtwrG/euBzaEjYeRqOgly7G0qviiXoJWnvEH2Z1plBdXgbyjv34pHTSb9zoeHMyDy33+DWy5Wt9Wo+TURtOYSQ==}
+  http-errors@2.0.1:
+    resolution: {integrity: sha512-4FbRdAX+bSdmo4AUFuS0WNiPz8NgFt+r8ThgNWmlrjQjt1Q7ZR9+zTlce2859x4KSXrwIsaeTqDoKQmtP8pLmQ==}
     engines: {node: '>= 0.8'}
 
   human-signals@8.0.1:
@@ -2582,8 +2593,8 @@ packages:
     resolution: {integrity: sha512-wCBiZ77u1tuWde6G/nfOtLaCTYcFDU5yCzARzK10y+rLhzYoL7a7yEemcopcc2Mzow7gZOIjnV2ym1NYmdiJOQ==}
     engines: {node: '>= 4'}
 
-  immer@11.2.14:
-    resolution: {integrity: sha512-Xujh/D+NWN1mM/eJb30ASOOTrI74DA6BV+SdkvfeIvHt8Pk70h0lP5l4LRIvBcEujxbw7LbVTFvcxgGg6pgvKA==}
+  immer@11.2.15:
+    resolution: {integrity: sha512-KbRz5Jw/RH4d3OYZrRLqoSLS6E7/8HP2MN31oxO9ZnLaWgEEHIyR7cByB+JbfTCrir4m3CYsP079x5FVYMN7ug==}
 
   import-fresh@3.3.0:
     resolution: {integrity: sha512-veYYhQa+D1QBKznvhUHxb8faxlrwUnxseDAbAp457E0wLNio2bOSKnjYDhMj+YiAq61xrMGhQk9iXVk5FzgQMw==}
@@ -2747,8 +2758,8 @@ packages:
   koa-static-resolver@1.1.0:
     resolution: {integrity: sha512-PU4EKsJ29ZBDT9UrmKScyj2U3MOFKOtNHLEP5P87BTCUARSros5a8tbIZM9tLiAJ8IUtHK+4CjY3xFwZ4xjDvQ==}
 
-  koa@3.2.1:
-    resolution: {integrity: sha512-e7IpWJrnanNUroVK2taAgMxoEZvHLXdQiNjeExSu/DEIWm83jaKGBgb7tLmu2rMYpA027qFB3iLR/k3AVpFRnA==}
+  koa@3.3.1:
+    resolution: {integrity: sha512-SzMFStC6+LiumxgcdTxpmQgk9W8W2Ci40fP5i7E0x1Lep7r6e6MJ52xBd5w8gkXHhpW8EFQVaLJ4bDEVERRgpA==}
     engines: {node: '>= 18'}
 
   konva@10.14.0:
@@ -2912,9 +2923,9 @@ packages:
     resolution: {integrity: sha512-ZDY+bPm5zTTF+YpCrAU9nK0UgICYPT0QtT1NZWFv4s++TNkcgVaT0g6+4R2uI4MjQjzysHB1zxuWL50hzaeXiw==}
     engines: {node: '>= 0.6'}
 
-  mime-types@3.0.1:
-    resolution: {integrity: sha512-xRc4oEhT6eaBpU1XF7AjpOFD+xQmXNB5OVKwp4tqCuBpHLS/ZbBDrc07mYTDqVMg6PfxUjjNp85O6Cd2Z/5HWA==}
-    engines: {node: '>= 0.6'}
+  mime-types@3.0.2:
+    resolution: {integrity: sha512-Lbgzdk0h4juoQ9fCKXW4by0UJqj+nOOrI9MJ1sSj4nI8aI2eo1qmvQEie4VD1glsS250n15LsWsYtCugiStS5A==}
+    engines: {node: '>=18'}
 
   min-indent@1.0.1:
     resolution: {integrity: sha512-I9jwMn07Sy/IwOj3zVkVik2JTvgpaykDZEigL6Rx6N9LbMywwUSMtxET+7lVoDLLd3O3IXwJwvuuns8UB/HeAg==}
@@ -2936,16 +2947,16 @@ packages:
     resolution: {integrity: sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==}
     engines: {node: '>=16 || 14 >=14.17'}
 
-  monocart-coverage-reports@3.0.0:
-    resolution: {integrity: sha512-e/1sowGv8sCDD/QV/6SPsaJz5i2VuPaY7hPlzAPiisgYaJHvuKOgDk78ixSFBGMgHjFcw7p/GDL1m1LcvfB3Dw==}
-    engines: {node: '>=22.15.0'}
+  monocart-coverage-reports@3.3.2:
+    resolution: {integrity: sha512-+D0tZeFzinqPWBArKfyJNUtpNvXfMw6EVn0Qb+zPG20MXM+yP+weeuXgK64Gb/tFtv8b8aDfOLbA4Rbmv53bHA==}
+    engines: {node: '>=22.18.0'}
     hasBin: true
 
-  monocart-locator@1.0.6:
-    resolution: {integrity: sha512-P4DCDxeOhy59KexF3yx/kD7y64HVxHO0lskxjxAML9kTOvQnD2jTpZWFQFEFyyABx32at3t77mWLKftFfk1wHQ==}
+  monocart-locator@2.0.0:
+    resolution: {integrity: sha512-2T/XzDj1VKcgQdxV6J+F77sei90GOWee8zdEcx4UmXh3oLUXl1p5MQ7R4dXQdUJRVyQdQ8zADTvyBHGroWDrAw==}
 
-  monocart-reporter@2.15.1:
-    resolution: {integrity: sha512-VObZ6iO/wxGIDT669Aze6yt0VvfPkkiBINVcl/UB3rFIBqskL42x0sXuy16VMvrIxelkPZDY7H956bZhVm2uYw==}
+  monocart-reporter@2.15.2:
+    resolution: {integrity: sha512-DDyULyx1LYoL7lJMiTMqWnM9nZ+4/UBqF8q1VGolyYXejea6y0QOUBjaKddkLCVmuj6B+F5N5nVQOg3EP5MivA==}
     hasBin: true
 
   mrmime@2.0.0:
@@ -2983,8 +2994,8 @@ packages:
     resolution: {integrity: sha512-YHs7BmmcsdAI5Ozuf8JZo6PT0mv2GIWC9vMfvUC3dp65M8hn7Ux8CPL+2oBI7juNuj9d0ndhTcznq2ODBps9cQ==}
     engines: {node: '>=18'}
 
-  node-stream-zip@1.16.0:
-    resolution: {integrity: sha512-ObaRrRoR8T68wF6suxHd7R4XQNamij6ZQHrwG7Dx1D2zeHcDNLsIOBcWrIwtDm7AsCXBguaPHgXhcjxDa2szrg==}
+  node-stream-zip@1.17.0:
+    resolution: {integrity: sha512-+jPSSbGsth/YEq/5DbqkE+egYT+LfcOYBwtq8ZMOSYzdsBgw9hmjHGyQb1cE6OWrYVaS3lmBTNTf/7vBR0G8nQ==}
     engines: {node: '>=0.12.0'}
 
   npm-run-path@6.0.0:
@@ -2999,8 +3010,8 @@ packages:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
-  on-finished@2.4.1:
-    resolution: {integrity: sha512-oVlzkg3ENAhCk2zdv7IJwd/QUD4z2RxRwpkcGY8psCVcCYZNq4wYnVWALHM+brtuJjePWiYF/ClmuDr8Ch5+kg==}
+  on-finished@2.4.2:
+    resolution: {integrity: sha512-ATWUv387i+nLD49EiDoOft5scf32Vsdz3ktrQJG9bi7jRFmaXTssvyvj1EmeKVVgvesbqUtvQQvaS2TpTukAZQ==}
     engines: {node: '>= 0.8'}
 
   optionator@0.9.3:
@@ -3290,8 +3301,8 @@ packages:
     peerDependencies:
       react: ^19.3.0
 
-  react-resizable-panels@4.27.4:
-    resolution: {integrity: sha512-rOVYhG+00U1ni9Yf1IATNUZTJUu0jMNfvlEFLiJ3eGAqBiJN+NNEApSllhJG3N7XkrGZecV1BCmtNhkkK9C7rQ==}
+  react-resizable-panels@4.27.6:
+    resolution: {integrity: sha512-EDJa5+6wR5PexavRaAfEShP6cJlYLEuWkTQB/Zx/43Z8iRkq7RZFu/qPtgfiewvOGcMTvV/8PFB9AkMQ46e18w==}
     peerDependencies:
       '@types/react': ^18.2.6 || ^19.0.0
       react: ^18.0.0 || ^19.0.0
@@ -3300,20 +3311,20 @@ packages:
       '@types/react':
         optional: true
 
-  react-resize-detector@12.3.0:
-    resolution: {integrity: sha512-mIDOVrTHKGnKe6qEUWi8dFdfHM5CPyTOpqoHctdMQf89Ljm/0qqDIzkP3vTRZZJi9/raaMiRxDEOqO4you5x+A==}
+  react-resize-detector@12.3.1:
+    resolution: {integrity: sha512-FeOO1D+6/UkMFGaHu1x592FzUhgyYgTfAnENJvf40SbMUOIfPRRQtq0XJROeTc/g9Wcjzr9svVslFL1nu19Vxg==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
 
-  react-router-dom@7.18.7:
-    resolution: {integrity: sha512-EBWBKV1TjvScebAIvidowN0Bfh9Bg7p54IDBRVJkFXz0wBKTBblDNLxUvCewx/GdzTiC7VWV/MOjWqsLWEMygA==}
+  react-router-dom@7.18.8:
+    resolution: {integrity: sha512-tBoMzcF25ShzymD2MtGwU7DZ08PXebgwGbHXS2VZS13Y0Ghm0K0cKxire4/WFaPxcZlpNFJNpa4byabt6l1sAQ==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
 
-  react-router@7.18.7:
-    resolution: {integrity: sha512-nXl672FFobymVY/Ywbo0DnlXV/+VXOB5pOslCeuVqoegwwL7sau2yASdyGoWHvPRxAoqUBrAiFZRdli4nT7Wow==}
+  react-router@7.18.8:
+    resolution: {integrity: sha512-LnPnMZTy6gMR7HWjFAC30coppvwdLOfLgjG0qCkagWg5lc6mwlZngf1UxIW4iONj/DM91q+uttSr4w298Jytsw==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       '@types/react': '>=18'
@@ -3476,10 +3487,6 @@ packages:
   statuses@1.5.0:
     resolution: {integrity: sha512-OpZ3zP+jT1PI7I8nemJX4AKmAX070ZkYPVWV/AaKTJl+tXCTGyVdC1a4SL8RUQYEwk/f34ZX8UTykN68FwrqAA==}
     engines: {node: '>= 0.6'}
-
-  statuses@2.0.1:
-    resolution: {integrity: sha512-RwNA9Z/7PrK06rYLIzFMlaF+l73iwpzsqRIFgbMLbTcLD6cOao82TaWefPXQvB2fOC4AjuYSEndS7N/mTCbkdQ==}
-    engines: {node: '>= 0.8'}
 
   statuses@2.0.2:
     resolution: {integrity: sha512-DvEy55V3DB7uknRo+4iOGT5fP1slR8wQohVdknigZPMpMstaKJQWhwiYBACJE3Ul2pTnATihhBYnRhZQHGBiRw==}
@@ -3867,8 +3874,8 @@ packages:
     engines: {node: '>=20.11'}
     hasBin: true
 
-  ws@8.22.0:
-    resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3967,7 +3974,7 @@ snapshots:
       '@atlaskit/ds-lib': 9.0.0(react@19.3.1)
       '@atlaskit/focus-ring': 6.0.0(@types/react@19.3.4)(react@19.3.1)(supports-color@7.2.0)
       '@atlaskit/icon': 38.5.1(react@19.3.1)(supports-color@7.2.0)
-      '@atlaskit/interaction-context': 4.1.0(react@19.3.1)
+      '@atlaskit/interaction-context': 4.3.1(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.1(react@19.3.1)
       '@atlaskit/primitives': 22.8.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)
       '@atlaskit/react-compiler-gating': 0.2.4(react@19.3.1)
@@ -4094,7 +4101,7 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/inline-edit@16.7.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)':
+  '@atlaskit/inline-edit@16.7.4(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@atlaskit/button': 25.8.3(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)
@@ -4108,7 +4115,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.4(react@19.3.1)
       '@atlaskit/textfield': 11.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)
       '@atlaskit/tokens': 20.15.2(react@19.3.1)(supports-color@7.2.0)
-      '@atlaskit/top-layer': 8.4.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)
+      '@atlaskit/top-layer': 9.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)
       '@atlaskit/visually-hidden': 4.4.0(react@19.3.1)
       '@babel/runtime': 7.27.0
       '@compiled/react': 2.0.0(react@19.3.1)
@@ -4117,11 +4124,6 @@ snapshots:
       - '@types/react'
       - react-dom
       - supports-color
-
-  '@atlaskit/interaction-context@4.1.0(react@19.3.1)':
-    dependencies:
-      '@babel/runtime': 7.27.0
-      react: 19.3.1
 
   '@atlaskit/interaction-context@4.3.1(react@19.3.1)':
     dependencies:
@@ -4240,7 +4242,7 @@ snapshots:
       '@atlaskit/app-provider': 8.3.0(react@19.3.1)(supports-color@7.2.0)
       '@atlaskit/css': 1.1.7(react@19.3.1)(supports-color@7.2.0)
       '@atlaskit/ds-lib': 9.0.0(react@19.3.1)
-      '@atlaskit/interaction-context': 4.1.0(react@19.3.1)
+      '@atlaskit/interaction-context': 4.3.1(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.4(react@19.3.1)
       '@atlaskit/tokens': 20.15.2(react@19.3.1)(supports-color@7.2.0)
       '@atlaskit/visually-hidden': 4.4.0(react@19.3.1)
@@ -4288,7 +4290,7 @@ snapshots:
 
   '@atlaskit/skeleton@4.4.4(react@19.3.1)(supports-color@7.2.0)':
     dependencies:
-      '@atlaskit/interaction-context': 4.1.0(react@19.3.1)
+      '@atlaskit/interaction-context': 4.3.1(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.1(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.4(react@19.3.1)
       '@atlaskit/tokens': 20.15.2(react@19.3.1)(supports-color@7.2.0)
@@ -4300,7 +4302,7 @@ snapshots:
 
   '@atlaskit/spinner@20.4.4(react@19.3.1)(supports-color@7.2.0)':
     dependencies:
-      '@atlaskit/interaction-context': 4.1.0(react@19.3.1)
+      '@atlaskit/interaction-context': 4.3.1(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.4(react@19.3.1)
       '@atlaskit/tokens': 20.15.2(react@19.3.1)(supports-color@7.2.0)
       '@babel/runtime': 7.27.0
@@ -4345,6 +4347,19 @@ snapshots:
       - supports-color
 
   '@atlaskit/tokens@20.15.2(react@19.3.1)(supports-color@7.2.0)':
+    dependencies:
+      '@atlaskit/ds-lib': 9.0.0(react@19.3.1)
+      '@atlaskit/platform-feature-flags': 2.2.1(react@19.3.1)
+      '@atlaskit/react-compiler-gating': 0.2.4(react@19.3.1)
+      '@babel/runtime': 7.27.0
+      '@babel/traverse': 7.29.10(supports-color@7.2.0)
+      '@babel/types': 7.29.11
+      bind-event-listener: 3.0.0
+      react: 19.3.1
+    transitivePeerDependencies:
+      - supports-color
+
+  '@atlaskit/tokens@20.17.0(react@19.3.1)(supports-color@7.2.0)':
     dependencies:
       '@atlaskit/ds-lib': 9.0.0(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.1(react@19.3.1)
@@ -4403,6 +4418,25 @@ snapshots:
       '@atlaskit/pragmatic-drag-and-drop': 4.0.1
       '@atlaskit/react-compiler-gating': 0.2.4(react@19.3.1)
       '@atlaskit/tokens': 20.15.2(react@19.3.1)(supports-color@7.2.0)
+      '@babel/runtime': 7.27.0
+      '@compiled/react': 2.0.0(react@19.3.1)
+      bind-event-listener: 3.0.0
+      raf-schd: 4.0.3
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      tiny-invariant: 1.3.3
+    transitivePeerDependencies:
+      - supports-color
+
+  '@atlaskit/top-layer@9.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)':
+    dependencies:
+      '@atlaskit/browser-apis': 1.2.0(react@19.3.1)
+      '@atlaskit/css': 1.1.7(react@19.3.1)(supports-color@7.2.0)
+      '@atlaskit/ds-lib': 9.0.0(react@19.3.1)
+      '@atlaskit/platform-feature-flags': 2.2.1(react@19.3.1)
+      '@atlaskit/pragmatic-drag-and-drop': 4.0.1
+      '@atlaskit/react-compiler-gating': 0.2.4(react@19.3.1)
+      '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@7.2.0)
       '@babel/runtime': 7.27.0
       '@compiled/react': 2.0.0(react@19.3.1)
       bind-event-listener: 3.0.0
@@ -5218,50 +5252,50 @@ snapshots:
 
   '@sec-ant/readable-stream@0.4.1': {}
 
-  '@sentry/browser-utils@11.27.0':
+  '@sentry/browser-utils@11.28.0':
     dependencies:
       '@sentry/conventions': 0.38.0
-      '@sentry/core': 11.27.0
+      '@sentry/core': 11.28.0
       web-vitals: 6.2.3
 
-  '@sentry/browser@11.27.0':
+  '@sentry/browser@11.28.0':
     dependencies:
-      '@sentry/browser-utils': 11.27.0
+      '@sentry/browser-utils': 11.28.0
       '@sentry/conventions': 0.38.0
-      '@sentry/core': 11.27.0
-      '@sentry/feedback': 11.27.0
-      '@sentry/replay': 11.27.0
-      '@sentry/replay-canvas': 11.27.0
+      '@sentry/core': 11.28.0
+      '@sentry/feedback': 11.28.0
+      '@sentry/replay': 11.28.0
+      '@sentry/replay-canvas': 11.28.0
 
   '@sentry/conventions@0.38.0': {}
 
-  '@sentry/core@11.27.0':
+  '@sentry/core@11.28.0':
     dependencies:
       '@sentry/conventions': 0.38.0
 
-  '@sentry/feedback@11.27.0':
+  '@sentry/feedback@11.28.0':
     dependencies:
-      '@sentry/core': 11.27.0
+      '@sentry/core': 11.28.0
 
-  '@sentry/react@11.27.0(react-router@7.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@sentry/react@11.28.0(react-router@7.18.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@sentry/browser': 11.27.0
+      '@sentry/browser': 11.28.0
       '@sentry/conventions': 0.38.0
-      '@sentry/core': 11.27.0
+      '@sentry/core': 11.28.0
       react: 19.3.1
     optionalDependencies:
-      react-router: 7.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react-router: 7.18.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
-  '@sentry/replay-canvas@11.27.0':
+  '@sentry/replay-canvas@11.28.0':
     dependencies:
-      '@sentry/browser-utils': 11.27.0
-      '@sentry/core': 11.27.0
-      '@sentry/replay': 11.27.0
+      '@sentry/browser-utils': 11.28.0
+      '@sentry/core': 11.28.0
+      '@sentry/replay': 11.28.0
 
-  '@sentry/replay@11.27.0':
+  '@sentry/replay@11.28.0':
     dependencies:
-      '@sentry/browser-utils': 11.27.0
-      '@sentry/core': 11.27.0
+      '@sentry/browser-utils': 11.28.0
+      '@sentry/core': 11.28.0
 
   '@sinclair/typebox@0.34.52': {}
 
@@ -5707,7 +5741,7 @@ snapshots:
 
   '@xobotyi/scrollbar-width@1.9.5': {}
 
-  '@zip.js/zip.js@2.27.0': {}
+  '@zip.js/zip.js@2.28.0': {}
 
   accepts@1.3.8:
     dependencies:
@@ -5720,13 +5754,15 @@ snapshots:
 
   acorn-loose@8.5.2:
     dependencies:
-      acorn: 8.19.0
+      acorn: 8.19.2
 
   acorn-walk@8.3.5:
     dependencies:
-      acorn: 8.19.0
+      acorn: 8.19.2
 
   acorn@8.19.0: {}
+
+  acorn@8.19.2: {}
 
   ajv@6.15.0:
     dependencies:
@@ -5785,13 +5821,13 @@ snapshots:
       is-alphanumerical: 2.0.1
       is-decimal: 2.0.1
 
-  beautiful-react-hooks@5.0.3(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(rxjs@7.8.2):
+  beautiful-react-hooks@5.0.3(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(rxjs@7.8.2):
     dependencies:
       lodash.debounce: 4.0.8
       lodash.throttle: 4.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      react-router-dom: 7.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react-router-dom: 7.18.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       rxjs: 7.8.2
 
   bind-event-listener@3.0.0: {}
@@ -5859,7 +5895,7 @@ snapshots:
 
   color-name@1.1.4: {}
 
-  commander@15.0.0: {}
+  commander@15.1.0: {}
 
   compare-versions@6.1.1: {}
 
@@ -5879,7 +5915,7 @@ snapshots:
 
   cookie@1.0.2: {}
 
-  cookies@0.9.1:
+  cookies@0.9.2:
     dependencies:
       depd: 2.0.0
       keygrip: 1.1.0
@@ -6384,12 +6420,12 @@ snapshots:
       statuses: 1.5.0
       toidentifier: 1.0.1
 
-  http-errors@2.0.0:
+  http-errors@2.0.1:
     dependencies:
       depd: 2.0.0
       inherits: 2.0.4
       setprototypeof: 1.2.0
-      statuses: 2.0.1
+      statuses: 2.0.2
       toidentifier: 1.0.1
 
   human-signals@8.0.1: {}
@@ -6402,7 +6438,7 @@ snapshots:
 
   ignore@7.0.14: {}
 
-  immer@11.2.14: {}
+  immer@11.2.15: {}
 
   import-fresh@3.3.0:
     dependencies:
@@ -6549,22 +6585,22 @@ snapshots:
 
   koa-static-resolver@1.1.0: {}
 
-  koa@3.2.1:
+  koa@3.3.1:
     dependencies:
       accepts: 1.3.8
       content-disposition: 1.0.1
       content-type: 1.0.5
-      cookies: 0.9.1
+      cookies: 0.9.2
       delegates: 1.0.0
       destroy: 1.2.0
       encodeurl: 2.0.0
       escape-html: 1.0.3
       fresh: 0.5.2
       http-assert: 1.5.0
-      http-errors: 2.0.0
+      http-errors: 2.0.1
       koa-compose: 4.1.0
-      mime-types: 3.0.1
-      on-finished: 2.4.1
+      mime-types: 3.0.2
+      on-finished: 2.4.2
       parseurl: 1.3.3
       statuses: 2.0.2
       type-is: 2.0.1
@@ -6682,7 +6718,7 @@ snapshots:
     dependencies:
       mime-db: 1.52.0
 
-  mime-types@3.0.1:
+  mime-types@3.0.2:
     dependencies:
       mime-db: 1.54.0
 
@@ -6705,13 +6741,13 @@ snapshots:
   minipass@7.1.3:
     optional: true
 
-  monocart-coverage-reports@3.0.0:
+  monocart-coverage-reports@3.3.2:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
-      acorn: 8.19.0
+      acorn: 8.19.2
       acorn-loose: 8.5.2
       acorn-walk: 8.3.5
-      commander: 15.0.0
+      commander: 15.1.0
       console-grid: 2.2.4
       convert-source-map: 2.0.0
       eight-colors: 1.3.3
@@ -6720,25 +6756,25 @@ snapshots:
       istanbul-lib-report: 3.0.1
       istanbul-reports: 3.2.0
       lz-utils: 2.1.1
-      monocart-locator: 1.0.6
-      node-stream-zip: 1.16.0
-      ws: 8.22.0
+      monocart-locator: 2.0.0
+      node-stream-zip: 1.17.0
+      ws: 8.23.4
       yazl: 3.3.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  monocart-locator@1.0.6: {}
+  monocart-locator@2.0.0: {}
 
-  monocart-reporter@2.15.1:
+  monocart-reporter@2.15.2:
     dependencies:
       console-grid: 2.2.4
       eight-colors: 1.3.3
-      koa: 3.2.1
+      koa: 3.3.1
       koa-static-resolver: 1.1.0
       lz-utils: 2.1.1
-      monocart-coverage-reports: 3.0.0
-      monocart-locator: 1.0.6
+      monocart-coverage-reports: 3.3.2
+      monocart-locator: 2.0.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -6771,7 +6807,7 @@ snapshots:
 
   node-releases@2.0.54: {}
 
-  node-stream-zip@1.16.0: {}
+  node-stream-zip@1.17.0: {}
 
   npm-run-path@6.0.0:
     dependencies:
@@ -6782,7 +6818,7 @@ snapshots:
 
   obug@3.0.0: {}
 
-  on-finished@2.4.1:
+  on-finished@2.4.2:
     dependencies:
       ee-first: 1.1.1
 
@@ -7072,27 +7108,27 @@ snapshots:
       react: 19.3.1
       scheduler: 0.28.0
 
-  react-resizable-panels@4.27.4(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-resizable-panels@4.27.6(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
       '@types/react': 19.3.4
 
-  react-resize-detector@12.3.0(react@19.3.1):
+  react-resize-detector@12.3.1(react@19.3.1):
     dependencies:
       es-toolkit: 1.54.0
       react: 19.3.1
 
-  react-router-dom@7.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-router-dom@7.18.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      react-router: 7.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react-router: 7.18.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     transitivePeerDependencies:
       - '@types/react'
 
-  react-router@7.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-router@7.18.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       cookie: 1.0.2
       react: 19.3.1
@@ -7260,8 +7296,6 @@ snapshots:
 
   statuses@1.5.0: {}
 
-  statuses@2.0.1: {}
-
   statuses@2.0.2: {}
 
   std-env@4.3.0: {}
@@ -7375,7 +7409,7 @@ snapshots:
     dependencies:
       content-type: 1.0.5
       media-typer: 1.1.0
-      mime-types: 3.0.1
+      mime-types: 3.0.2
 
   typeface-roboto@1.1.13: {}
 
@@ -7527,7 +7561,7 @@ snapshots:
 
   why-is-node-running@3.2.1: {}
 
-  ws@8.22.0: {}
+  ws@8.23.4: {}
 
   xml-name-validator@5.0.0: {}
 
