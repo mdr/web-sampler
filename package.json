@@ -73,7 +73,7 @@
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.15",
-    "@trivago/prettier-plugin-sort-imports": "^6.0.2",
+    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
     "@types/async-lock": "^1.4.2",
     "@types/audioworklet": "^0.0.103",
     "@types/file-saver": "^2.0.7",
